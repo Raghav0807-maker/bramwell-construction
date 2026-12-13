@@ -1,0 +1,6 @@
+{
+  "name": "Bramwell Construction",
+  "description": "Commercial, custom residential, and structural construction firm website with service capabilities, project portfolio, and validated project estimate enquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
